@@ -24,7 +24,7 @@ jobs:
         run: python -m pip install -r requirements.txt
 
       - name: Run tests
-        run: python -m pytest -v --cov=pricing --cov-report=term-missing --cov-report=markdown:coverage.md --cov-fail-under=90
+        run: python -m pytest -v --cov=pricing --cov-branch --cov-report=term-missing --cov-report=markdown:coverage.md --cov-fail-under=100
 
       - name: Coverage summary
         if: always()
