@@ -5,7 +5,7 @@ output "vpc_id" {
 
 output "public_subnets" {
   description = "Public subnets: name => subnet ID"
-  value       = {
+  value = {
     for name, s in var.subnets :
     name => aws_subnet.this[name].id if s.public
   }
@@ -13,7 +13,7 @@ output "public_subnets" {
 
 output "private_subnets" {
   description = "Private subnets: name => subnet ID"
-  value       = {
+  value = {
     for name, s in var.subnets :
     name => aws_subnet.this[name].id if !s.public
   }
