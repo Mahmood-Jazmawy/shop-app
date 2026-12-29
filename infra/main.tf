@@ -21,5 +21,5 @@ name = var.name
 vpc_cidr = "10.0.0.0/16"
 }
 output "public_subnets" {
-value = module.network.public_subnets
+value = module.network.public_subnet_list
 }
